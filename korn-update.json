@@ -1,10 +1,10 @@
 {
  "format": "korn-update/1",
- "version": "1.9.106",
- "file": "KORN-BOT_v1.9.106.kpkg",
- "size": 16644792,
- "sha256": "f1be7998fd0040d00e30f90f188febd81804e535030c091cc358d353308a1322",
- "made": "2026-12-12T08:48:20.505Z",
- "sig": "mU88rOAeDkkL+vsBNX08kGSWNfsm03IXtknXfGhnWkP8VKfrQMOsyd0CWQ6i0c7Zk60TiP/Jh7uTLOpL7xK9Kg==",
+ "version": "1.9.107",
+ "file": "KORN-BOT_v1.9.107.kpkg",
+ "size": 16659961,
+ "sha256": "f9a12d43114a89433e6882186ed3a07406237912de089c9792e4454cda66d585",
+ "made": "2026-12-12T15:02:43.525Z",
+ "sig": "wGEWJr5G/hTzo1UkX0oV0BOelZVj9208Qh6WcJzPgeBUT4lxiOg25WfPBM4kp96kqqeUUtmmPCgIcAmf+Q9W4Q==",
  "key": "773F-BA7D-2E88-975C"
 }
